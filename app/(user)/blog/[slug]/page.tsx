@@ -97,7 +97,7 @@ export async function generateMetadata({ params: { slug } }: Props): Promise<Met
 export default async function Post({ params: { slug } }: Props) {
     if (!client) {
         return (
-            <div className="max-w-[800px] w-full mx-auto pt-40 smartphone:px-[15px] smartphone:max-w-full smartphone:pt-32">
+            <div className="max-w-[830px] w-full mx-auto px-[15px] pt-40 smartphone:pt-32">
                 <h1 className="text-5xl font-bold text-black mb-4 smartphone:text-xl">Configuração não encontrada</h1>
                 <p className="text-lg mb-10">As configurações do Sanity não estão disponíveis. Verifique as variáveis de ambiente.</p>
                 <Link href="/" className="bg-[#ccc] text-lg mt-10 text-gray inline-block py-3 px-14 rounded-lg hover:text-white">Voltar</Link>
@@ -124,7 +124,7 @@ export default async function Post({ params: { slug } }: Props) {
 
     if (!post) {
         return (
-            <div className="max-w-[800px] w-full mx-auto pt-40 smartphone:px-[15px] smartphone:max-w-full smartphone:pt-32">
+            <div className="max-w-[830px] w-full mx-auto px-[15px] pt-40 smartphone:pt-32">
                 <h1 className="text-5xl font-bold text-black mb-4 smartphone:text-xl">Post não encontrado</h1>
                 <p className="text-lg mb-10">O post que você está procurando não existe ou foi removido.</p>
                 <Link href="/" className="bg-[#ccc] text-lg mt-10 text-gray inline-block py-3 px-14 rounded-lg hover:text-white">Voltar</Link>
@@ -142,11 +142,11 @@ export default async function Post({ params: { slug } }: Props) {
     // ];
 
     return (
-        <div className="max-w-[800px] w-full mx-auto pt-40 smartphone:px-[15px] smartphone:max-w-full smartphone:pt-32">
+        <div className="max-w-[830px] w-full mx-auto px-[15px] pt-40 smartphone:pt-32">
             {/* Rastreador de visualizações (invisível) */}
             <ViewTracker postId={post._id} />
             
-            <h1 className="text-5xl font-bold text-black mb-4 smartphone:text-xl">{ post?.title }</h1>
+            <h1 className="text-5xl font-bold text-black mt-0 mb-4 tablet:text-4xl smartphone:text-2xl">{ post?.title }</h1>
             <p className="font-bold smartphone:text-base mb-6">{ new Date(post?._createdAt).toLocaleDateString('pt-BR', {
                 day: 'numeric',
                 month: 'long',

@@ -52,9 +52,9 @@ export function Header() {
         <>
             {/* Barra superior com informações de contato */}
             <div className={`fixed top-0 left-0 bg-[#2a2a2a] w-full z-[100] smartphone:hidden transition-shadow duration-300 ${isScrolled ? 'shadow-lg' : ''}`}>
-                <div className="w-full max-w-[1410px] mx-auto py-[8px]">
-                    <div className="flex flex-row justify-between items-center w-full">
-                        <div className="text-white text-[14px] font-medium">
+                <div className="w-full max-w-[1410px] mx-auto py-[8px] px-[15px]">
+                    <div className="flex flex-row justify-between items-center w-full tablet:justify-center">
+                        <div className="text-white text-[14px] font-medium tablet:hidden">
                             Soluções integradas de engenharia em um único grupo de empresas
                         </div>
                         <div className="flex flex-row items-center gap-[15px]">
