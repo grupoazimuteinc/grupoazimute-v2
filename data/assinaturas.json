@@ -40,6 +40,10 @@
     {
       "id": "comercial",
       "title": "Comercial"
+    },
+    {
+      "id": "projetos",
+      "title": "Projetos"
     }
   ],
   "campaigns": [
@@ -303,6 +307,135 @@
         "+55 47 3473-6777"
       ],
       "email": "recepcao@azimute.eng.br"
+    },
+    {
+      "slug": "cristiana-da-cunha-batista",
+      "template": "grupo_azimute",
+      "category": "administrativo",
+      "active": true,
+      "name": "Cristiana da Cunha Batista",
+      "role": "Analista de Recursos Humanos",
+      "department": "Administrativo",
+      "company": "Grupo Azimute",
+      "phones": [
+        "+55 47 3473-6777",
+        "+55 47 99884-8733"
+      ],
+      "email": "cristiana@azimute.eng.br"
+    },
+    {
+      "slug": "josilene-aparecida-airoso-de-oliveira",
+      "template": "grupo_azimute",
+      "category": "administrativo",
+      "active": true,
+      "name": "Josilene Aparecida Airoso de Oliveira",
+      "role": "Analista de Recursos Humanos",
+      "department": "Administrativo",
+      "company": "Grupo Azimute",
+      "phones": [
+        "+55 47 3473-6777",
+        "+55 47 99884-8733"
+      ],
+      "email": "josi@grupoazimute.com.br"
+    },
+    {
+      "slug": "kathelen-rodrigues",
+      "template": "grupo_azimute",
+      "category": "administrativo",
+      "active": true,
+      "name": "Kathelen Rodrigues",
+      "role": "Assistente de Marketing",
+      "department": "Administrativo",
+      "company": "Grupo Azimute",
+      "phones": [
+        "+55 47 3473-6777"
+      ],
+      "email": "kathelen@grupoazimute.com.br"
+    },
+    {
+      "slug": "daiane-albrecht",
+      "template": "grupo_azimute",
+      "category": "projetos",
+      "active": true,
+      "name": "Daiane Albrecht",
+      "role": "Gerente de Projetos | Engª. Civil",
+      "department": "Setor de Projetos",
+      "company": "Azimute Engenharia",
+      "phones": [
+        "+55 47 3473-6777"
+      ],
+      "email": "daiane.albrecht@azimute.eng.br"
+    },
+    {
+      "slug": "gustavo-k-valdez",
+      "template": "grupo_azimute",
+      "category": "projetos",
+      "active": true,
+      "name": "Gustavo K. Valdez",
+      "role": "Coordenador de Projetos | Engº. Civil",
+      "department": "Setor de Projetos",
+      "company": "Azimute Engenharia",
+      "phones": [
+        "+55 47 3473-6777"
+      ],
+      "email": "gustavo.valdez@azimute.eng.br"
+    },
+    {
+      "slug": "ana-claudia-matias",
+      "template": "grupo_azimute",
+      "category": "projetos",
+      "active": true,
+      "name": "Ana Cláudia Matias",
+      "role": "Assistente de Engenharia | Eng. Civil",
+      "department": "Setor de Projetos",
+      "company": "Azimute Engenharia",
+      "phones": [
+        "+55 47 3473-6777"
+      ],
+      "email": "ana.claudia@azimute.eng.br"
+    },
+    {
+      "slug": "beatriz-crema-duarte",
+      "template": "grupo_azimute",
+      "category": "projetos",
+      "active": true,
+      "name": "Beatriz Crema Duarte",
+      "role": "Estagiária",
+      "department": "Setor de Projetos",
+      "company": "Azimute Engenharia",
+      "phones": [
+        "+55 47 3473-6777",
+        "+55 47 99607-4602"
+      ],
+      "email": "beatriz.duarte@azimute.eng.br"
+    },
+    {
+      "slug": "carla-celine",
+      "template": "grupo_azimute",
+      "category": "projetos",
+      "active": true,
+      "name": "Carla Celine",
+      "role": "Estagiária",
+      "department": "Setor de Projetos",
+      "company": "Azimute Engenharia",
+      "phones": [
+        "+55 47 3473-6777"
+      ],
+      "email": "carla.celine@azimute.eng.br"
+    },
+    {
+      "slug": "caroline-ferreira-matos",
+      "template": "grupo_azimute",
+      "category": "projetos",
+      "active": true,
+      "name": "Caroline Ferreira Matos",
+      "role": "Estagiária",
+      "department": "Setor de Projetos",
+      "company": "Azimute Engenharia",
+      "phones": [
+        "+55 47 3473-6777"
+      ],
+      "email": "caroline.matos@azimute.eng.br"
     }
   ]
 }
