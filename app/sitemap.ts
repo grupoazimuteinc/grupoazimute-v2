@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { client } from '@/lib/sanity.client'
+import { getVideoSitemapEntries } from '@/lib/videos'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.grupoazimute.com.br'
@@ -73,6 +74,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     },
     {
+      url: `${baseUrl}/videos`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/noticias`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
@@ -109,5 +116,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  return [...staticPages, ...blogPages]
+  // Páginas de vídeos
+  const videoEntries = await getVideoSitemapEntries()
+  const videoPages: MetadataRoute.Sitemap = videoEntries.map((video) => ({
+    url: `${baseUrl}/videos/${video.slug}`,
+    lastModified: new Date(video._updatedAt),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
+  return [...staticPages, ...blogPages, ...videoPages]
 }

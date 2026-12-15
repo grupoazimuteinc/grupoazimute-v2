@@ -38,7 +38,7 @@ export default async function AzimuteSan() {
                             <span>(47) 3473-6777</span>
                         </a>
 
-                        <a href="https://api.whatsapp.com/send?phone=5547996522702">
+                        <a href="https://wa.me/5547997701050">
                             <svg width="27px" height="27px" viewBox="0 0 27 27" version="1.1">
                                 <g id="Page-1" stroke="none" strokeWidth="1" fill="none" fillRule="evenodd">
                                     <g id="Home-Copy" transform="translate(-1075.000000, -543.000000)">
@@ -52,7 +52,7 @@ export default async function AzimuteSan() {
                                 </g>
                             </svg>
 
-                            <span>(47) 99652-2702</span>
+                            <span>(47) 99770-1050</span>
                         </a>
 
                         <a href="mailto:comercial@azimutesan.com.br">

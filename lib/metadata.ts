@@ -227,6 +227,12 @@ export const pageMetadata = {
     keywords: ['blog', 'notícias', 'tendências', 'insights', 'mercado'],
     url: '/blog',
   },
+  videos: {
+    title: 'Vídeos - Grupo Azimute',
+    description: 'Vídeos e Shorts do Grupo Azimute: projetos de engenharia, inspeção com robôs e georadar, saneamento, aerolevantamento com drones e bastidores das empresas do grupo.',
+    keywords: ['vídeos', 'shorts', 'engenharia', 'inspeção de redes', 'drones', 'saneamento'],
+    url: '/videos',
+  },
   noticias: {
     title: 'Notícias - Grupo Azimute',
     description: 'Fique por dentro das principais notícias do setor de engenharia civil, construção, tecnologia e sustentabilidade.',

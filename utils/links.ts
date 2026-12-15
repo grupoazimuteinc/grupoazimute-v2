@@ -34,6 +34,10 @@ export const links = [
         ]
     },
     {
+        title: 'Vídeos',
+        href: '/videos'
+    },
+    {
         title: 'Contato',
         href: '#',
         children: [

@@ -2,13 +2,19 @@ import BannerSlider from '@/components/banner-slider'
 import SwiperEmpresasGrupo from '@/components/swiper-empresas-grupo'
 import EmpresasGrupoSection from '@/components/empresas-grupo-section'
 import { LatestPosts } from '@/components/latest-posts'
+import { LatestVideos } from '@/components/videos/latest-videos'
+import { getAllVideos } from '@/lib/videos'
 import { GSAPAnimations } from '@/components/gsap-animations'
 import { getPageMetadata } from '@/lib/metadata'
 import Image from 'next/image'
 
 export const metadata = getPageMetadata('home')
 
-export default function Home() {
+export const revalidate = 300
+
+export default async function Home() {
+  const videos = await getAllVideos()
+
   return (
     <main>
       <GSAPAnimations />
@@ -84,6 +90,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Seção de Vídeos e Shorts (some se não houver vídeos cadastrados no Sanity) */}
+      <LatestVideos videos={videos} />
 
       {/* Seção Últimas Publicações do Blog */}
       <section id="noticias">
