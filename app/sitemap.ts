@@ -74,7 +74,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     },
     {
-      url: `${baseUrl}/videos`,
+      url: `${baseUrl}/azimute-em-acao`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
       priority: 0.7,
@@ -119,7 +119,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Páginas de vídeos
   const videoEntries = await getVideoSitemapEntries()
   const videoPages: MetadataRoute.Sitemap = videoEntries.map((video) => ({
-    url: `${baseUrl}/videos/${video.slug}`,
+    url: `${baseUrl}/azimute-em-acao/${video.slug}`,
     lastModified: new Date(video._updatedAt),
     changeFrequency: 'monthly' as const,
     priority: 0.6,

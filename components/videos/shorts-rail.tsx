@@ -197,7 +197,7 @@ function ShortsViewer({ shorts, startIndex, onClose }: { shorts: VideoItem[]; st
             <span className={`news-tag ${short.empresa} !mb-1`}>{empresaLabel(short.empresa, 'short')}</span>
             <p className="text-white font-semibold leading-snug mb-2">{short.title}</p>
             <div className="flex gap-4 text-sm pointer-events-auto">
-              <Link href={`/videos/${short.slug}`} className="text-white/80 hover:text-white underline">
+              <Link href={`/azimute-em-acao/${short.slug}`} className="text-white/80 hover:text-white underline">
                 Detalhes
               </Link>
               <a

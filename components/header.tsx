@@ -97,7 +97,7 @@ export function Header() {
                                             <li><Link href="/aria">Aria - Imagem e Tecnologia</Link></li>
                                         </ul>
                                     </span>
-                                    <Link href="/videos" className="header-sublink medium-screen:text-[14px] ml-[10px]">Vídeos</Link>
+                                    <Link href="/azimute-em-acao" className="header-sublink medium-screen:text-[14px] ml-[10px]">Azimute em Ação</Link>
                                     <Link href="/contato" className="header-sublink medium-screen:text-[14px] ml-[10px]">Contato</Link>
                                     <Link href="/solicite-orcamento" className="header-sublink medium-screen:text-[14px] ml-[10px]">Solicite um Orçamento</Link>
                                     <Link href="/pesquisa-de-satisfacao" className="header-sublink medium-screen:text-[14px] ml-[10px]">Pesquisa de Satisfação</Link>

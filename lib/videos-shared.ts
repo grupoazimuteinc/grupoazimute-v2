@@ -21,6 +21,11 @@ export function empresaLabel(value?: string | null, variant: 'title' | 'short' =
 }
 
 export const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@grupo_azimute'
+export const YOUTUBE_PODCAST_URL = 'https://www.youtube.com/@grupo_azimute/podcasts'
+
+/** Nome e rota da seção de vídeos. */
+export const PODCAST_NAME = 'Azimute em Ação'
+export const VIDEOS_PATH = '/azimute-em-acao'
 
 export interface VideoItem {
   _id: string
@@ -34,6 +39,8 @@ export interface VideoItem {
   duracao?: string | null
   destaque?: boolean
   resumo?: string | null
+  /** Para Shorts: _id do episódio completo de onde o corte saiu. */
+  episodioId?: string | null
   /** URL pronta da capa (personalizada ou do YouTube). */
   thumbnailUrl: string
 }

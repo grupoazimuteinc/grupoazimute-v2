@@ -8,10 +8,10 @@ export function formatVideoDate(date: string) {
   return new Date(date).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })
 }
 
-/** Card de vídeo horizontal: leva para a página do vídeo em /videos/[slug]. */
+/** Card de vídeo horizontal: leva para a página do vídeo em /azimute-em-acao/[slug]. */
 export function VideoCard({ video, dark = false }: { video: VideoItem; dark?: boolean }) {
   return (
-    <Link href={`/videos/${video.slug}`} className="group block no-underline">
+    <Link href={`/azimute-em-acao/${video.slug}`} className="group block no-underline">
       <article>
         <div className="relative aspect-video overflow-hidden rounded-xl bg-gray-200">
           <Image

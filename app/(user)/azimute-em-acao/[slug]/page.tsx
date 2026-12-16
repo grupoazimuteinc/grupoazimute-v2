@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: video.title,
     description: video.resumo || `Assista ao vídeo ${video.title}, da ${empresaLabel(video.empresa)}.`,
     image: video.formato === 'short' ? `https://i.ytimg.com/vi/${video.youtubeId}/maxresdefault.jpg` : video.thumbnailUrl,
-    url: `/videos/${video.slug}`,
+    url: `/azimute-em-acao/${video.slug}`,
   })
 
   return {
@@ -48,12 +48,21 @@ export default async function VideoPage({ params }: Props) {
   if (!video) notFound()
 
   const isShort = video.formato === 'short'
-  const pageUrl = `${siteConfig.url}/videos/${video.slug}`
+  const pageUrl = `${siteConfig.url}/azimute-em-acao/${video.slug}`
 
   const maisDaEmpresa = all.filter((v) => v._id !== video._id && v.empresa === video.empresa && v.formato === 'longo').slice(0, 3)
   const maisVideos =
     maisDaEmpresa.length > 0 ? maisDaEmpresa : all.filter((v) => v._id !== video._id && v.formato === 'longo').slice(0, 3)
-  const outrosShorts = all.filter((v) => v._id !== video._id && v.formato === 'short').slice(0, 12)
+  // Episódio: mostra os próprios cortes. Short: mostra os outros cortes do mesmo episódio.
+  const episodioId = isShort ? video.episodioId : video._id
+  const cortesDoEpisodio = episodioId
+    ? all.filter((v) => v._id !== video._id && v.formato === 'short' && v.episodioId === episodioId)
+    : []
+  const outrosShorts =
+    cortesDoEpisodio.length > 0
+      ? cortesDoEpisodio
+      : all.filter((v) => v._id !== video._id && v.formato === 'short').slice(0, 12)
+  const episodioCompleto = isShort && video.episodioId ? all.find((v) => v._id === video.episodioId) : undefined
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -81,7 +90,7 @@ export default async function VideoPage({ params }: Props) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Início', item: siteConfig.url },
-      { '@type': 'ListItem', position: 2, name: 'Vídeos', item: `${siteConfig.url}/videos` },
+      { '@type': 'ListItem', position: 2, name: 'Azimute em Ação', item: `${siteConfig.url}/azimute-em-acao` },
       { '@type': 'ListItem', position: 3, name: video.title, item: pageUrl },
     ],
   }
@@ -94,7 +103,7 @@ export default async function VideoPage({ params }: Props) {
         <nav aria-label="Navegação estrutural" className="text-sm text-gray-500 mb-6">
           <Link href="/" className="text-gray-500 hover:text-gray-800">Início</Link>
           <span className="mx-2">/</span>
-          <Link href="/videos" className="text-gray-500 hover:text-gray-800">Vídeos</Link>
+          <Link href="/azimute-em-acao" className="text-gray-500 hover:text-gray-800">Azimute em Ação</Link>
         </nav>
 
         <div className={isShort ? 'grid grid-cols-1 lg:grid-cols-[400px_1fr] gap-12 items-start' : 'max-w-[1000px] mx-auto'}>
@@ -170,10 +179,24 @@ export default async function VideoPage({ params }: Props) {
         </section>
       )}
 
+      {episodioCompleto && (
+        <section className="container pb-16 smartphone:pb-10">
+          <h2 className="text-2xl font-bold text-gray-800 mb-6">Assista ao episódio completo</h2>
+          <div className="max-w-[420px]">
+            <VideoCard video={episodioCompleto} />
+          </div>
+        </section>
+      )}
+
       {outrosShorts.length > 0 && (
         <section className="bg-[#313131] py-16 smartphone:py-10">
           <div className="container">
-            <ShortsRail shorts={outrosShorts} title="Shorts" dark moreHref="/videos" />
+            <ShortsRail
+              shorts={outrosShorts}
+              title={cortesDoEpisodio.length > 0 ? (isShort ? 'Outros cortes deste episódio' : 'Cortes deste episódio') : 'Cortes'}
+              dark
+              moreHref="/azimute-em-acao"
+            />
           </div>
         </section>
       )}
@@ -190,10 +213,10 @@ export default async function VideoPage({ params }: Props) {
           </div>
           <div className="text-center mt-12">
             <Link
-              href="/videos"
+              href="/azimute-em-acao"
               className="inline-flex items-center bg-blue-600 hover:bg-blue-600/90 text-white font-semibold px-8 py-4 rounded-lg no-underline"
             >
-              Ver todos os vídeos
+              Ver todos os episódios
             </Link>
           </div>
         </section>

@@ -228,10 +228,10 @@ export const pageMetadata = {
     url: '/blog',
   },
   videos: {
-    title: 'Vídeos - Grupo Azimute',
-    description: 'Vídeos e Shorts do Grupo Azimute: projetos de engenharia, inspeção com robôs e georadar, saneamento, aerolevantamento com drones e bastidores das empresas do grupo.',
-    keywords: ['vídeos', 'shorts', 'engenharia', 'inspeção de redes', 'drones', 'saneamento'],
-    url: '/videos',
+    title: 'Azimute em Ação - Podcast do Grupo Azimute',
+    description: 'Azimute em Ação, o podcast do Grupo Azimute: conversas sobre os desafios, bastidores e transformações da engenharia no Brasil, com episódios completos e cortes de cada empresa do grupo.',
+    keywords: ['azimute em ação', 'podcast', 'podcast de engenharia', 'vídeos', 'shorts', 'saneamento', 'infraestrutura'],
+    url: '/azimute-em-acao',
   },
   noticias: {
     title: 'Notícias - Grupo Azimute',

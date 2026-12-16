@@ -19,7 +19,8 @@ const videoFields = groq`
   duracao,
   destaque,
   resumo,
-  thumbnail
+  thumbnail,
+  "episodioId": episodio._ref
 `
 
 type RawVideo = Omit<VideoItem, 'youtubeId' | 'thumbnailUrl'> & {

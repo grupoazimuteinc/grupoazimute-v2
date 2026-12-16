@@ -42,6 +42,16 @@ export default defineType({
       validation: (Rule) => Rule.required(),
     }),
     defineField({
+      name: 'episodio',
+      title: 'Episódio de origem',
+      description: 'Para Shorts que são cortes de um episódio: escolha o episódio completo. Os cortes aparecem junto do episódio na home e na página dele.',
+      type: 'reference',
+      group: 'principal',
+      to: [{ type: 'video' }],
+      options: { filter: 'formato == "longo"' },
+      hidden: ({ document }) => document?.formato !== 'short',
+    }),
+    defineField({
       name: 'title',
       title: 'Título',
       type: 'string',

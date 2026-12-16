@@ -34,8 +34,8 @@ export const links = [
         ]
     },
     {
-        title: 'Vídeos',
-        href: '/videos'
+        title: 'Azimute em Ação',
+        href: '/azimute-em-acao'
     },
     {
         title: 'Contato',

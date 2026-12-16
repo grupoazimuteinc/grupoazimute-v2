@@ -19,6 +19,16 @@ const nextConfig = {
     async redirects() {
         return [
             {
+                source: '/videos',
+                destination: '/azimute-em-acao',
+                permanent: true,
+            },
+            {
+                source: '/videos/:slug',
+                destination: '/azimute-em-acao/:slug',
+                permanent: true,
+            },
+            {
                 source: '/tools',
                 destination: '/dashboard/tools',
                 permanent: true,
