@@ -16,9 +16,9 @@ export const announcementPopupConfig: AnnouncementPopupConfig = {
   id: 'boas-festas-ferias-2026',
   enabled: true,
   startsAt: '2026-12-18T00:00:00-03:00',
-  endsAt: '2027-01-04T23:59:59-03:00',
+  endsAt: '2027-01-11T23:59:59-03:00',
   delayMs: 1000,
   desktopImage,
   mobileImage,
-  alt: 'Boas Festas do Grupo Azimute: estaremos em férias coletivas de 21/12/2026 a 04/01/2027',
+  alt: 'Boas Festas do Grupo Azimute: estaremos em férias coletivas de 21/12/2026 a 11/01/2027',
 }
