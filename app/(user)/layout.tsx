@@ -12,6 +12,8 @@ import IsoBadges from '@/components/iso-badges'
 import BitrixWidget from '@/components/bitrix-form/BitrixWidget'
 import { HolidayNotice } from '@/components/holiday-notice'
 import { holidayNoticeConfig } from '@/config/holiday-notice.config'
+import { AnnouncementPopup } from '@/components/announcement-popup'
+import { announcementPopupConfig } from '@/config/announcement-popup.config'
 import { BitrixModalProvider } from '@/components/bitrix-form/BitrixModalContext'
 import BitrixFormModal from '@/components/bitrix-form/BitrixFormModal'
 
@@ -79,6 +81,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Toaster position="bottom-right" toastOptions={{ duration: 3000 }} />
 
           {/* <HolidayNotice config={holidayNoticeConfig} /> */}
+
+          <AnnouncementPopup config={announcementPopupConfig} />
 
           <Header />
 
